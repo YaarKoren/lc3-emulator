@@ -110,7 +110,11 @@ dkms.conf
 # Ignore code-workspaces
 *.code-workspace
 
+# Windows
+*:Zone.Identifier
+
 .gdb_history
 utest
 main
 *.log
+lc3_demo
