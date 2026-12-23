@@ -14,6 +14,10 @@ From `tests/lc3tests`:
 
 When asked for a program, try `../lc3/2048.bin`.
 
+## Architecture
+
+![Class diagram](docs/UML_LC3_Emulator.png)
+
 ## Credits
 
 Unit tests use [`mu_test.h`](inc/mu_test.h), a minimal header-only test framework by Muhammad Zahalqa.
